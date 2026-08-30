@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 import streamlit as st
 import pickle
-
+from sklearn.ensemble import RandomForestClassifier
 
 
 st.set_page_config(page_title='NABIL_Iris' , page_icon='🐍')
